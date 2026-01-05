@@ -1,0 +1,23 @@
+{
+  "name": "UWA-990",
+  "version": "1.0.0",
+  "description": "",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "ingest": "npx tsx src/ingest/index.ts",
+    "ui:dev": "cd ui && npm run dev",
+    "ui:build": "cd ui && npm run build",
+    "ui:preview": "cd ui && npm run preview"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^5.2.3",
+    "glob": "^11.0.2",
+    "sql.js": "^1.13.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.21.0",
+    "typescript": "^5.5.3"
+  },
+  "private": true
+}
